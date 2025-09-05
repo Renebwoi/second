@@ -1,0 +1,94 @@
+*{
+    box-sizing: border-box;
+}
+body{
+    display: flex;
+    flex-wrap: wrap;
+}
+/* div{
+    background-color: black;
+    color: white;
+    width: 200px;
+    height: 100px; 
+    aspect-ratio: 2/1;
+    animation: myAnimation 5s ease-in;
+} */
+
+section.bigSection{
+    display: flex;
+    width: 100vw;
+}
+
+section{
+    width: 100px;
+    height: 50px;
+    background-color: black;
+     /* animation: jump 3s ease-in-out 2s infinite forwards;
+    animation: move 2s ease 2s 2 forwards; 
+    border: 2px solid black;
+    transform: scale(1.5);
+    transition-duration: 2s; */
+}
+
+.bigSection:last-child{
+    background-color: blue;
+}
+
+/* section:hover{
+    background-color: red;
+}
+
+input:focus{
+    background-color: green;
+}
+
+
+@keyframes move {
+    from{
+        background-color: black;
+    }
+    to{
+        background-color: yellow;
+    }
+}
+
+@keyframes jump{
+    25%{
+        transform: translate(50px, 0px) rotate(45deg);
+    }
+    50%{
+        transform: translate(50px, 50px) rotate(-45deg);
+    }
+    75%{
+        transform: translate(0px, 50px) rotate(180deg);
+    }
+    100%{
+        transform: translate(0px, 0px) rotate(720deg);
+    }
+}
+
+@media (min-width:400px) {
+    section.bigSection{
+        flex-direction: column;
+        height: 700px;
+    }
+} */
+
+
+/* p::before{
+    content: "Hello";
+    background-color: red;
+}
+
+p::after{
+    display: block;
+    content: " ";
+    width: 20px;
+    height: 20px;
+    background-color: yellow;
+} */
+
+p::first-line{
+    font-size: 32px;
+    font-weight: bold;
+}
